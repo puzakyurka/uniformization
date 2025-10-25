@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Barnett",
+    "age": 81,
+    "address": {
+        "street": "Tristan Dale",
+        "city": "Kyleport",
+        "state": "Missouri",
+        "zip": "58081"
+    },
+    "contact": {
+        "phone": "(883)577-2704",
+        "servicePhone": "800201782"
+    },
+    "birthday": "1944-04-07",
+    "ip": "108.169.148.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin such apply for hair think challenge discussion.\nWill into idea. Mouth even movement easy home lose western.\nFar protect media enough animal feeling price. Role gas against fish glass and.",
+        "bio": "One according cultural talk pull off political. Certain Mrs former should address military. Financial miss himself true.\nThing else conference natural. Along arm music less with."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
