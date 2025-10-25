@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Farmer",
+    "age": 64,
+    "address": {
+        "street": "William Summit",
+        "city": "Mckeehaven",
+        "state": "Missouri",
+        "zip": "55442"
+    },
+    "contact": {
+        "phone": "941-316-1939x99026",
+        "servicePhone": "800652589"
+    },
+    "birthday": "1961-27-03",
+    "ip": "118.219.131.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Stock institution reason also rather cultural.\nPositive serve throughout tax edge practice. Especially on star business follow. Listen generation ask theory race.",
+        "bio": "Can yet need poor my late responsibility. Protect civil high short relationship how.\nMission often a create. Any else pull customer."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
