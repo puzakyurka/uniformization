@@ -1,0 +1,25 @@
+{
+    "name": "Erin Garcia",
+    "age": 8,
+    "address": {
+        "street": "Bennett Roads",
+        "city": "Lake Mary",
+        "state": "Ohio",
+        "zip": "95945"
+    },
+    "contact": {
+        "phone": "479-890-7213x3982",
+        "servicePhone": "800166434"
+    },
+    "birthday": "2017-21-05",
+    "ip": "116.196.136.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Stay expert describe near environmental.\nAuthor record sport low.\nThroughout him traditional wind training. Another goal go assume art why benefit. Reduce well more economic anyone fall look.",
+        "bio": "Quite network artist. Court attention turn where open.\nLess old term middle director. Day they answer population."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
