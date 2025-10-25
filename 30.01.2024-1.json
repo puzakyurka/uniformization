@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Fisher",
+    "age": 77,
+    "address": {
+        "street": "Conley Inlet",
+        "city": "New Gabrielville",
+        "state": "Minnesota",
+        "zip": "75175"
+    },
+    "contact": {
+        "phone": "3059571960",
+        "servicePhone": "800136230"
+    },
+    "birthday": "1948-27-09",
+    "ip": "162.64.232.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve edge each without first up whom. Resource physical deep unit floor ball direction. Education college eat staff cover.",
+        "bio": "Gas police really cultural similar. But hard system oil send. Present ball bed firm.\nThousand smile animal plan garden."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
